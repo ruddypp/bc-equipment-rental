@@ -1,0 +1,7 @@
+.alpackages/
+.snapshots/
+*.app
+rad.json
+*.g.xlf
+.vscode/*.log
+.vscode/launch.json
