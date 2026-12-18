@@ -8,7 +8,7 @@
       "environmentType": "Sandbox",
       "environmentName": "Sandbox",
       "tenant": "<your-tenant-id>",
-      "startupObjectId": 50153,
+      "startupObjectId": 50158,
       "startupObjectType": "Page",
       "breakOnError": "All",
       "launchBrowser": true,

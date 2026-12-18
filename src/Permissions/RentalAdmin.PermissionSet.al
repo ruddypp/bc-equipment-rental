@@ -17,5 +17,10 @@ permissionset 50150 "RENTAL ADMIN"
         page "Rental Order List" = X,
         page "Rental Order" = X,
         page "Rental Order Subform" = X,
-        codeunit "Rental Order Mgt." = X;
+        codeunit "Rental Order Mgt." = X,
+        tabledata "Rental Cue" = RIMD,
+        table "Rental Cue" = X,
+        page "Rental Activities" = X,
+        page "Rental Active Orders" = X,
+        page "Rental Manager Role Center" = X;
 }
