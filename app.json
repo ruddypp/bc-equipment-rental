@@ -1,8 +1,8 @@
-{
+﻿{
   "id": "fb9ab3d5-70bd-4332-ad81-a3ade836724b",
   "name": "Equipment Rental",
   "publisher": "Rugen",
-  "version": "1.0.0.0",
+  "version": "1.0.1.0",
   "brief": "Rent equipment to customers and invoice through standard sales invoices.",
   "description": "Equipment Rental: equipment master, rental orders with release/return flow, and sales invoice creation.",
   "privacyStatement": "",
